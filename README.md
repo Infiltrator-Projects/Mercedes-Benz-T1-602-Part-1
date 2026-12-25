@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz T1 · 602 · Part 1](previewimage.png)
 
+## History
+
+Mercedes-Benz introduced its new light transporter in 1977. Production began in Bremen, giving the van its enduring German nickname, the *Bremer*. Factory literature used the designation TN, and the same family became widely known as the **T1**. The 602 series included the familiar 3.5-tonne delivery vans.
+
+A short bonnet placed the engine partly ahead of the driver. Power went to the rear wheels, leaving the body behind the cab free to take a flat loading platform, an enclosed van or rows of seats. The original 307 D used a 2.4-litre four-cylinder diesel. Its output rose from 48 to 53 kW during the model’s life.
+
+The 309 D brought a three-litre five-cylinder diesel to the range. That extra cylinder was particularly welcome when a van spent much of its time near its weight limit. Both engine families appear here in freight, passenger and ambulance bodies.
+
 ## Installation
 
 1. [Download 900000602.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-602-Part-1/raw/refs/heads/main/production/900000602.zip).
