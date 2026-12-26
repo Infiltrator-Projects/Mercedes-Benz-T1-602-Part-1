@@ -14,8 +14,8 @@ The 309 D brought a three-litre five-cylinder diesel to the range. That extra cy
 
 ## Installation
 
-1. [Download 900000602.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-602-Part-1/raw/refs/heads/main/production/900000602.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000602.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-602-Part-1/raw/refs/heads/main/production/900000602.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000602/workshopconfig.ini`.
 
 ## Vehicles
